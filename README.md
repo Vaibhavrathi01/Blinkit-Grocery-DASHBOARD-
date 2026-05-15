@@ -1,9 +1,11 @@
-Blinkit Sales Performance Dashboard Report
-Executive SummaryTotal Sales: 1.20M USD generated across all channels.
+**Blinkit Sales Performance Dashboard Report** 
+
+Total Sales: 1.20M USD generated across all channels.
 Average Ratings: 3.92 out of 5 stars.
 Average Sales: 140.99 USD per transaction.
 Product Catalog: 9K total distinct items available.
-Key Insights & Channel Breakdown
+
+**Key Insights & Channel Breakdown**:
 Top Performing Outlets: Supermarket Type1 leads with 787.55K USD in total sales across 5,577 items.
 Underperforming Outlets: Supermarket Type3 contributes the lowest sales at 130.71K USD.
 Outlet Size Performance: Medium-sized outlets drive the highest volume, contributing 507.9K USD (42.27%).
